@@ -1,0 +1,345 @@
+{
+"A": {
+"base": "ش",
+"shift": "»",
+"caps": "ش",
+"opt": null,
+"optshift": null
+},
+"S": {
+"base": "س",
+"shift": "«",
+"caps": "س",
+"opt": "ے",
+"optshift": "ے"
+},
+"D": {
+"base": "ي",
+"shift": "ى",
+"caps": "ي",
+"opt": "ی",
+"optshift": "ی"
+},
+"F": {
+"base": "ب",
+"shift": null,
+"caps": "ب",
+"opt": "پ",
+"optshift": "پ"
+},
+"H": {
+"base": "ا",
+"shift": "آ",
+"caps": "ا",
+"opt": "ٰ",
+"optshift": null
+},
+"G": {
+"base": "ل",
+"shift": null,
+"caps": "ل",
+"opt": "ٓ",
+"optshift": null
+},
+"Z": {
+"base": "ظ",
+"shift": "'",
+"caps": "ظ",
+"opt": null,
+"optshift": null
+},
+"X": {
+"base": "ط",
+"shift": null,
+"caps": "ط",
+"opt": null,
+"optshift": null
+},
+"C": {
+"base": "ذ",
+"shift": "ئ",
+"caps": "ذ",
+"opt": "ڈ",
+"optshift": "ڈ"
+},
+"V": {
+"base": "د",
+"shift": "ء",
+"caps": "د",
+"opt": "ڑ",
+"optshift": "ڑ"
+},
+"ISO": {
+"base": "§",
+"shift": "±",
+"caps": "\u0003",
+"opt": "\u0003",
+"optshift": "\u0003"
+},
+"B": {
+"base": "ز",
+"shift": "أ",
+"caps": "ز",
+"opt": "ژ",
+"optshift": "ژ"
+},
+"Q": {
+"base": "ض",
+"shift": "َ",
+"caps": "ض",
+"opt": "‘",
+"optshift": null
+},
+"W": {
+"base": "ص",
+"shift": "ً",
+"caps": "ص",
+"opt": "’",
+"optshift": null
+},
+"E": {
+"base": "ث",
+"shift": "ِ",
+"caps": "ث",
+"opt": "“",
+"optshift": null
+},
+"R": {
+"base": "ق",
+"shift": "ٍ",
+"caps": "ق",
+"opt": "”",
+"optshift": "؉"
+},
+"Y": {
+"base": "غ",
+"shift": "ٌ",
+"caps": "غ",
+"opt": null,
+"optshift": null
+},
+"T": {
+"base": "ف",
+"shift": "ُ",
+"caps": "ف",
+"opt": "ڤ",
+"optshift": "ڤ"
+},
+"1": {
+"base": "١",
+"shift": "!",
+"caps": "1",
+"opt": "ظ",
+"optshift": "ظ"
+},
+"2": {
+"base": "٢",
+"shift": "@",
+"caps": "2",
+"opt": "ط",
+"optshift": "❊"
+},
+"3": {
+"base": "٣",
+"shift": "#",
+"caps": "3",
+"opt": "ذ",
+"optshift": "£"
+},
+"4": {
+"base": "٤",
+"shift": "$",
+"caps": "4",
+"opt": "د",
+"optshift": "€"
+},
+"6": {
+"base": "٦",
+"shift": "^",
+"caps": "6",
+"opt": "ٱ",
+"optshift": null
+},
+"5": {
+"base": "٥",
+"shift": "٪",
+"caps": "5",
+"opt": "∞",
+"optshift": null
+},
+"=": {
+"base": "=",
+"shift": "+",
+"caps": "=",
+"opt": null,
+"optshift": null
+},
+"9": {
+"base": "٩",
+"shift": ")",
+"caps": "9",
+"opt": null,
+"optshift": null
+},
+"7": {
+"base": "٧",
+"shift": "&",
+"caps": "7",
+"opt": null,
+"optshift": null
+},
+"-": {
+"base": "-",
+"shift": "ـ",
+"caps": "-",
+"opt": "_",
+"optshift": "_"
+},
+"8": {
+"base": "٨",
+"shift": "*",
+"caps": "8",
+"opt": null,
+"optshift": null
+},
+"0": {
+"base": "٠",
+"shift": "(",
+"caps": "0",
+"opt": "°",
+"optshift": null
+},
+"]": {
+"base": "ة",
+"shift": "{",
+"caps": "ة",
+"opt": null,
+"optshift": null
+},
+"O": {
+"base": "خ",
+"shift": "]",
+"caps": "خ",
+"opt": null,
+"optshift": null
+},
+"U": {
+"base": "ع",
+"shift": "ْ",
+"caps": "ع",
+"opt": "ە",
+"optshift": "ە"
+},
+"[": {
+"base": "ج",
+"shift": "}",
+"caps": "ج",
+"opt": "چ",
+"optshift": "چ"
+},
+"I": {
+"base": "ه",
+"shift": "ّ",
+"caps": "ه",
+"opt": null,
+"optshift": null
+},
+"P": {
+"base": "ح",
+"shift": "[",
+"caps": "ح",
+"opt": null,
+"optshift": null
+},
+"L": {
+"base": "م",
+"shift": "٬",
+"caps": "م",
+"opt": null,
+"optshift": null
+},
+"J": {
+"base": "ت",
+"shift": null,
+"caps": "ت",
+"opt": "ٹ",
+"optshift": "ٹ"
+},
+"'": {
+"base": "؛",
+"shift": "\"",
+"caps": "؛",
+"opt": "…",
+"optshift": "…"
+},
+"K": {
+"base": "ن",
+"shift": "٫",
+"caps": "ن",
+"opt": "ں",
+"optshift": "ں"
+},
+";": {
+"base": "ك",
+"shift": ":",
+"caps": "ك",
+"opt": "گ",
+"optshift": "ک"
+},
+"\\": {
+"base": "\\",
+"shift": "|",
+"caps": "\\",
+"opt": null,
+"optshift": null
+},
+",": {
+"base": "،",
+"shift": ">",
+"caps": "،",
+"opt": ",",
+"optshift": ","
+},
+"/": {
+"base": "/",
+"shift": "؟",
+"caps": "/",
+"opt": "÷",
+"optshift": "÷"
+},
+"N": {
+"base": "ر",
+"shift": "إ",
+"caps": "ر",
+"opt": null,
+"optshift": null
+},
+"M": {
+"base": "و",
+"shift": "ؤ",
+"caps": "و",
+"opt": null,
+"optshift": null
+},
+".": {
+"base": ".",
+"shift": "<",
+"caps": ".",
+"opt": null,
+"optshift": null
+},
+"`": {
+"base": "ـ",
+"shift": null,
+"caps": "ـ",
+"opt": null,
+"optshift": null
+},
+"SPACE": {
+"base": " ",
+"shift": " ",
+"caps": " ",
+"opt": " ",
+"optshift": " "
+}
+}
