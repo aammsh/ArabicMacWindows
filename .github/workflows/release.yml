@@ -1,0 +1,44 @@
+name: Release
+
+# Builds ArabicMacWindows.zip (installer files only) and publishes it as the
+# latest GitHub release, so README can link to a direct download.
+on:
+  push:
+    branches: [main]
+    paths:
+      - install.cmd
+      - uninstall.cmd
+      - files/install.ps1
+      - files/uninstall.ps1
+      - files/bin/**
+      - .github/workflows/release.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build zip
+        run: |
+          mkdir -p dist/ArabicMacWindows/files
+          cp install.cmd uninstall.cmd dist/ArabicMacWindows/
+          cp files/install.ps1 files/uninstall.ps1 dist/ArabicMacWindows/files/
+          cp -r files/bin dist/ArabicMacWindows/files/
+          cd dist && zip -r -X ArabicMacWindows.zip ArabicMacWindows
+          unzip -l ArabicMacWindows.zip
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v1.${{ github.run_number }}"
+          gh release create "$tag" dist/ArabicMacWindows.zip \
+            --target "${{ github.sha }}" \
+            --title "Arabic (Mac) for Windows $tag" \
+            --notes "نزّل ArabicMacWindows.zip، وفك ضغطه، ثم انقر نقرًا مزدوجًا على install." \
+            --latest
