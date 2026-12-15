@@ -1,10 +1,12 @@
 # Arabic (Mac) لويندوز
 
+**[تحميل مباشر: ArabicMacWindows.zip](https://github.com/aammsh/ArabicMacWindows/releases/latest/download/ArabicMacWindows.zip)**
+
 تخطيط «Arabic» المدمج في macOS منقولًا إلى ويندوز، بطبقاته كلها، مع فرق واحد: الأرقام إنجليزية (1 2 3).
 
 ## التثبيت
 
-1. نزّل المستودع (Code ← Download ZIP) وفك ضغطه على جهاز ويندوز.
+1. [نزّل ArabicMacWindows.zip](https://github.com/aammsh/ArabicMacWindows/releases/latest/download/ArabicMacWindows.zip) وفك ضغطه على جهاز ويندوز.
 2. انقر نقرًا مزدوجًا على `install`، ووافق على صلاحيات المدير.
 3. سجّل الخروج ثم الدخول، وبدّل إلى **Arabic (Mac)** بـ `Win + Space`.
 
